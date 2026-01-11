@@ -188,7 +188,7 @@ footer {
     padding: 15px;
 }
 /* RESPONSIVE */
-@media (max-width: 768px) {
+@media (max-width: 500px) {
     .home-content {
         flex-direction: column;
         text-align: center;
@@ -197,7 +197,7 @@ footer {
     .home-image img {
         width: 200px;
         height: 200px;
-        object-position: 10%;
+        
     }
 }
 
